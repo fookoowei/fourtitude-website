@@ -1,0 +1,22 @@
+<div class="container">
+  <div class="page-text">
+    <h1 class="page-title">
+      UI & UX Design
+    </h1>
+    <p class="page-description">
+      We bring value to your business by producing seamless, multi-platform digital experiences that result in strong, meaningful user engagements. Read more about our services below.
+    </p>
+  </div>
+
+  <div class="card-grid">
+    <div class="card" *ngFor="let card of cards">
+      <img [src]="card.image" alt="card image" />
+
+      <p class="card-header-text">{{ card.header }}</p>
+
+      <h3 class="card-title">{{ card.title }}</h3>
+
+      <p class="card-description">{{ card.description }}</p>
+    </div>
+  </div>
+</div>

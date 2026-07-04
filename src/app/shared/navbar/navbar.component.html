@@ -1,0 +1,23 @@
+<nav class="navbar-bg">
+  <div class="container">
+    <a class="navbar-brand-link" routerLink="." fragment="development" routerLinkActive="active" (click)="isOpen=false">
+      <img src="assets/logo/logo.webp" alt="Logo" class="navbar-brand">
+    </a>
+
+    <button class="navbar-toggle" aria-label="Toggle navigation" (click)="isOpen = !isOpen">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <ul class="navbar-nav" [class.open]="isOpen">
+    <li class="nav-item">
+        <a class="nav-link" routerLink="." fragment="development" routerLinkActive="active" (click)="isOpen=false">Development & Integration</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" routerLink="." fragment="design" routerLinkActive="active" (click)="isOpen=false">UI & UX Design</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" routerLink="." fragment="connect" routerLinkActive="active" (click)="isOpen=false">Connect</a>
+    </li>
+    </ul>
+  </div>
+</nav>
